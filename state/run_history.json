@@ -1,19 +1,5 @@
 [
   {
-    "run_id": "da0d039a-e84a-4b15-83f5-bb4e53d7fe2b",
-    "started_at": "2026-11-19T11:24:12.055890+00:00",
-    "finished_at": "2026-11-19T11:24:13.531844+00:00",
-    "duration_seconds": 1.48,
-    "tier_run": "P2",
-    "sources_polled": 4,
-    "sources_successful": 4,
-    "sources_failed": 0,
-    "jobs_fetched": 22,
-    "jobs_new": 0,
-    "jobs_duplicates": 22,
-    "status": "COMPLETED"
-  },
-  {
     "run_id": "5040fb9a-52dc-49bd-b33c-fbc6476a166c",
     "started_at": "2026-11-19T17:39:31.854393+00:00",
     "finished_at": "2026-11-19T17:40:15.218962+00:00",
@@ -1397,6 +1383,20 @@
     "jobs_fetched": 18,
     "jobs_new": 0,
     "jobs_duplicates": 18,
+    "status": "COMPLETED"
+  },
+  {
+    "run_id": "723bbb72-dff9-4785-814c-9ea898bb2221",
+    "started_at": "2026-11-29T22:55:39.569341+00:00",
+    "finished_at": "2026-11-29T22:55:40.499105+00:00",
+    "duration_seconds": 0.93,
+    "tier_run": "P1",
+    "sources_polled": 3,
+    "sources_successful": 3,
+    "sources_failed": 0,
+    "jobs_fetched": 48,
+    "jobs_new": 0,
+    "jobs_duplicates": 48,
     "status": "COMPLETED"
   }
 ]
