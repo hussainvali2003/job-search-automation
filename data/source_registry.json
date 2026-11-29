@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T06:12:34.638820+00:00",
+  "generated_at": "2026-11-29T06:55:53.869212+00:00",
   "sources": [
     {
       "source_id": "greenhouse_elastic",
@@ -25,7 +25,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:00:27.223696+00:00",
       "last_success_at": "2026-11-29T02:00:27.223696+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632935+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861953+00:00"
     },
     {
       "source_id": "greenhouse_airbnb",
@@ -50,7 +50,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:00:29.570398+00:00",
       "last_success_at": "2026-11-29T02:00:29.570398+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632942+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861962+00:00"
     },
     {
       "source_id": "greenhouse_stripe",
@@ -75,7 +75,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:00:38.474851+00:00",
       "last_success_at": "2026-11-29T02:00:38.474851+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632947+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861967+00:00"
     },
     {
       "source_id": "greenhouse_datadog",
@@ -100,7 +100,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:00:42.764329+00:00",
       "last_success_at": "2026-11-29T02:00:42.764329+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632950+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861970+00:00"
     },
     {
       "source_id": "greenhouse_phonepe",
@@ -116,16 +116,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:11.499763+00:00",
+      "last_fetched_at": "2026-11-29T06:55:49.454646+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632953+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861973+00:00"
     },
     {
       "source_id": "greenhouse_razorpay",
@@ -141,16 +141,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:11.554212+00:00",
+      "last_fetched_at": "2026-11-29T06:55:49.597906+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632955+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861976+00:00"
     },
     {
       "source_id": "greenhouse_groww",
@@ -175,7 +175,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T00:05:53.457072+00:00",
       "last_success_at": "2026-11-29T00:05:53.457072+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632958+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861979+00:00"
     },
     {
       "source_id": "greenhouse_meesho",
@@ -191,16 +191,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:11.736096+00:00",
+      "last_fetched_at": "2026-11-29T06:55:49.727767+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632960+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861982+00:00"
     },
     {
       "source_id": "greenhouse_freshworks",
@@ -216,16 +216,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:11.880896+00:00",
+      "last_fetched_at": "2026-11-29T06:55:49.768273+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632962+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861983+00:00"
     },
     {
       "source_id": "greenhouse_chargebee",
@@ -241,16 +241,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:11.941647+00:00",
+      "last_fetched_at": "2026-11-29T06:55:49.812610+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632963+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861985+00:00"
     },
     {
       "source_id": "lever_palantir",
@@ -275,7 +275,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:00:58.654824+00:00",
       "last_success_at": "2026-11-29T02:00:58.654824+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632966+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861988+00:00"
     },
     {
       "source_id": "lever_cloudflare",
@@ -291,16 +291,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.096653+00:00",
+      "last_fetched_at": "2026-11-29T06:55:50.143453+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632969+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861991+00:00"
     },
     {
       "source_id": "lever_figma",
@@ -316,16 +316,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.110450+00:00",
+      "last_fetched_at": "2026-11-29T06:55:50.501570+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632970+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861993+00:00"
     },
     {
       "source_id": "lever_atlassian",
@@ -341,16 +341,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.248793+00:00",
+      "last_fetched_at": "2026-11-29T06:55:50.834316+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632971+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861995+00:00"
     },
     {
       "source_id": "lever_coinbase",
@@ -366,16 +366,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.270016+00:00",
+      "last_fetched_at": "2026-11-29T06:55:51.185963+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632973+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861996+00:00"
     },
     {
       "source_id": "ashby_linear",
@@ -400,7 +400,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T00:05:53.730555+00:00",
       "last_success_at": "2026-11-29T00:05:53.730555+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632975+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.861999+00:00"
     },
     {
       "source_id": "ashby_ramp",
@@ -425,7 +425,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:01:00.050762+00:00",
       "last_success_at": "2026-11-29T02:01:00.050762+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632977+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862001+00:00"
     },
     {
       "source_id": "ashby_sentry",
@@ -450,7 +450,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:01:00.330010+00:00",
       "last_success_at": "2026-11-29T02:01:00.330010+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632979+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862003+00:00"
     },
     {
       "source_id": "smartrecruiters_bosch",
@@ -475,7 +475,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:01:00.880297+00:00",
       "last_success_at": "2026-11-29T02:01:00.880297+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632980+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862005+00:00"
     },
     {
       "source_id": "recruitee_bunq",
@@ -500,7 +500,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T06:12:33.808518+00:00",
       "last_success_at": "2026-11-29T06:12:33.808518+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632981+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862007+00:00"
     },
     {
       "source_id": "workable_skroutz",
@@ -525,7 +525,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T00:05:53.918738+00:00",
       "last_success_at": "2026-11-29T00:05:53.918738+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632983+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862009+00:00"
     },
     {
       "source_id": "greenhouse_postman",
@@ -541,16 +541,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.327409+00:00",
+      "last_fetched_at": "2026-11-29T06:55:51.301915+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632984+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862011+00:00"
     },
     {
       "source_id": "greenhouse_browserstack",
@@ -566,16 +566,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.382552+00:00",
+      "last_fetched_at": "2026-11-29T06:55:51.425876+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632986+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862012+00:00"
     },
     {
       "source_id": "greenhouse_hasura",
@@ -591,16 +591,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.435287+00:00",
+      "last_fetched_at": "2026-11-29T06:55:51.464556+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632987+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862014+00:00"
     },
     {
       "source_id": "greenhouse_rubrik",
@@ -625,7 +625,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:01:03.438755+00:00",
       "last_success_at": "2026-11-29T02:01:03.438755+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632989+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862016+00:00"
     },
     {
       "source_id": "greenhouse_couchbase",
@@ -641,16 +641,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.490453+00:00",
+      "last_fetched_at": "2026-11-29T06:55:51.507582+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632990+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862017+00:00"
     },
     {
       "source_id": "greenhouse_confluent",
@@ -666,16 +666,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.541074+00:00",
+      "last_fetched_at": "2026-11-29T06:55:51.572891+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632991+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862019+00:00"
     },
     {
       "source_id": "lever_deliveroo",
@@ -691,16 +691,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.557361+00:00",
+      "last_fetched_at": "2026-11-29T06:55:53.102358+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632993+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862021+00:00"
     },
     {
       "source_id": "lever_cleartax",
@@ -716,16 +716,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.572410+00:00",
+      "last_fetched_at": "2026-11-29T06:55:53.459596+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632994+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862022+00:00"
     },
     {
       "source_id": "lever_slice",
@@ -741,16 +741,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.588346+00:00",
+      "last_fetched_at": "2026-11-29T06:55:53.785021+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632995+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862023+00:00"
     },
     {
       "source_id": "ashby_replit",
@@ -775,7 +775,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:01:03.694193+00:00",
       "last_success_at": "2026-11-29T02:01:03.694193+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632996+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862025+00:00"
     },
     {
       "source_id": "ashby_vanta",
@@ -800,7 +800,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T02:01:04.095394+00:00",
       "last_success_at": "2026-11-29T02:01:04.095394+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632997+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862027+00:00"
     },
     {
       "source_id": "greenhouse_infosys",
@@ -816,16 +816,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.640558+00:00",
+      "last_fetched_at": "2026-11-29T06:55:53.823501+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.632999+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862029+00:00"
     },
     {
       "source_id": "bamboohr_company",
@@ -850,7 +850,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T06:12:34.242369+00:00",
       "last_success_at": "2026-11-29T06:12:34.242369+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.633000+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862031+00:00"
     },
     {
       "source_id": "workable_inmobi",
@@ -875,7 +875,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T06:12:34.386483+00:00",
       "last_success_at": "2026-11-29T06:12:34.386483+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.633001+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862032+00:00"
     },
     {
       "source_id": "smartrecruiters_visa",
@@ -900,7 +900,7 @@
       "registry_source": "seed",
       "last_fetched_at": "2026-11-29T06:12:34.632797+00:00",
       "last_success_at": "2026-11-29T06:12:34.632797+00:00",
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.633002+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862034+00:00"
     },
     {
       "source_id": "greenhouse_invalid_9999",
@@ -916,16 +916,16 @@
       "fresh_jobs_30d": 0,
       "total_jobs_fetched_30d": 0,
       "duplicate_jobs_30d": 0,
-      "total_requests_30d": 16,
+      "total_requests_30d": 17,
       "successful_requests_30d": 0,
-      "failed_requests_30d": 16,
-      "consecutive_failures": 16,
+      "failed_requests_30d": 17,
+      "consecutive_failures": 17,
       "avg_response_time_ms": 0.0,
       "health_status": "SUSPECTED_BROKEN",
       "registry_source": "seed",
-      "last_fetched_at": "2026-11-22T06:16:12.695105+00:00",
+      "last_fetched_at": "2026-11-29T06:55:53.861840+00:00",
       "last_success_at": null,
-      "last_tier_evaluated_at": "2026-11-29T06:12:34.633004+00:00"
+      "last_tier_evaluated_at": "2026-11-29T06:55:53.862035+00:00"
     }
   ]
 }
